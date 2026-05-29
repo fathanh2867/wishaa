@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>wishaa𐙚 | links</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: radial-gradient(circle at top, #ff4fa3, #ff78c6, #1a0010);
+    overflow: hidden;
+    color: white;
+  }
+
+  /* floating glow */
+  .blob {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 105, 180, 0.25);
+    filter: blur(80px);
+    border-radius: 50%;
+    animation: float 8s infinite alternate;
+  }
+
+  .blob:nth-child(1){ top: 5%; left: 10%; }
+  .blob:nth-child(2){ bottom: 5%; right: 10%; animation-delay: 2s; }
+
+  @keyframes float {
+    from { transform: translateY(0px) scale(1); }
+    to { transform: translateY(-30px) scale(1.2); }
+  }
+
+  .container {
+    width: 100%;
+    max-width: 420px;
+    padding: 25px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* PROFILE CARD */
+  .profile-card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.2);
+
+    padding: 25px;
+    border-radius: 25px;
+
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  }
+
+  .avatar {
+    font-size: 70px;
+    animation: float2 3s infinite ease-in-out;
+  }
+
+  @keyframes float2 {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  h1 {
+    font-size: 30px;
+    margin-top: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+  }
+
+  .bio {
+    font-size: 13px;
+    color: rgba(255,255,255,0.8);
+    margin-top: 5px;
+  }
+
+  /* LINKS */
+  .links {
+    margin-top: 20px;
+  }
+
+  .link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 14px 16px;
+    margin: 10px 0;
+
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 16px;
+
+    text-decoration: none;
+    color: white;
+
+    transition: 0.3s ease;
+  }
+
+  .link:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.18);
+    box-shadow: 0 10px 25px rgba(255, 79, 163, 0.4);
+  }
+
+  .left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #ff4fa3, #ff8ccf);
+    font-size: 18px;
+
+    box-shadow: 0 5px 15px rgba(255, 79, 163, 0.4);
+  }
+
+  .title {
+    font-weight: 700;
+    font-size: 14px;
+  }
+
+  .subtitle {
+    font-size: 11px;
+    opacity: 0.7;
+  }
+
+  .arrow {
+    font-size: 18px;
+    opacity: 0.7;
+    transition: 0.2s;
+  }
+
+  .link:hover .arrow {
+    transform: translateX(5px);
+    opacity: 1;
+  }
+
+  /* FOOTER */
+  .footer {
+    margin-top: 15px;
+    font-size: 11px;
+    opacity: 0.7;
+  }
+
+</style>
+</head>
+
+<body>
+
+<div class="blob"></div>
+<div class="blob"></div>
+
+<div class="container">
+
+  <div class="profile-card">
+
+    <div class="avatar">❀˖°
+    <h1>wishaa𐙚</h1>
+    <div class="bio">digital space • aesthetic vibes • welcome 💗</div>
+
+    <div class="links">
+
+      <a class="link" href="https://whatsapp.com/channel/0029Vb8qvKJ96H4ThB8y5g2t">
+        <div class="left">
+          <div class="icon">𐙚</div>
+          <div>
+            <div class="title">WhatsApp Channel</div>
+            <div class="subtitle">join the space</div>
+          </div>
+        </div>
+        <div class="arrow">›</div>
+      </a>
+
+      <a class="link" href="https://chat.whatsapp.com/KpBrPRnxEJZJrkOqzyyxaU">
+        <div class="left">
+          <div class="icon">🍥</div>
+          <div>
+            <div class="title">Community GC</div>
+            <div class="subtitle">friends & vibes</div>
+          </div>
+        </div>
+        <div class="arrow">›</div>
+      </a>
+
+      <a class="link" href="https://www.tiktok.com/@daisydwii">
+        <div class="left">
+          <div class="icon">✮</div>
+          <div>
+            <div class="title">TikTok</div>
+            <div class="subtitle">@wishaa𐙚</div>
+          </div>
+        </div>
+        <div class="arrow">›</div>
+      </a>
+
+      <a class="link" href="https://open.spotify.com">
+        <div class="left">
+          <div class="icon">𝄞⨾💿✮˚.⋆</div>
+          <div>
+            <div class="title">Spotify</div>
+            <div class="subtitle">playlist mood</div>
+          </div>
+        </div>
+        <div class="arrow">›</div>
+      </a>
+
+    </div>
+
+    <div class="footer">
+      made with wishaa𐙚
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
